@@ -79,5 +79,5 @@ management and policies by vote, contract, or otherwise. Control can be direct o
 
 Commercial redistribution
 To request permission to resell this release or include it in a paid product,
-contact Hacksoft through PowerShell Gallery Contact Owners:
-https://www.powershellgallery.com/packages/VideoTools/1.9.0.2/ContactOwners
+contact Hacksoft through the VideoTools project on GitHub:
+https://github.com/hacksoft2/VideoTools/issues/new
