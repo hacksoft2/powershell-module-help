@@ -13,6 +13,10 @@
 <main>
   <h1>Hacksoft PowerShell module help</h1>
   <p>Help for 64-bit Windows PowerShell 5.1, in English and French. The modules include local help at installation.</p>
+  <h2 id="hacksoftbridge">Hacksoft Android Bridge</h2>
+  <p>Use PowerShell 7.2 or later on Windows x64 to connect a phone, join a hotspot or mirror the screen. Help is available in English.</p>
+  <pre><code>Update-Help -FullyQualifiedModule @{ModuleName="HacksoftBridge"; RequiredVersion="1.5.0"} -UICulture en-US
+Get-Help HacksoftBridge\Connect-ADB -Full</code></pre>
   <h2 id="gpuinfo">GPUInfo</h2>
   <p>Inventory Windows graphics adapters, dedicated memory, drivers and codec reference data.</p>
   <pre><code>Get-Help about_GPUInfo
@@ -32,7 +36,7 @@ Get-Help VideoTools\New-VideoConversion -Examples</code></pre>
     <p>L’aide installée couvre l’inventaire graphique et matériel, le sondage multimédia et la préparation d’arguments FFmpeg. Utilisez <code>Get-Help</code> pour la consulter.</p>
     <pre><code>Update-Help -Module GPUInfo,HWInformation,VideoTools -UICulture fr-CA,fr-FR</code></pre>
   </section>
-  <p>Current module license: <a href="licenses/Sustainable-Use-1.0.txt">Sustainable Use License 1.0</a>. Earlier releases: <a href="LICENSE.txt">MIT License</a>.</p>
+  <p>Current module license: <a href="licenses/Sustainable-Use-1.0.txt">Sustainable Use License 1.0</a>.</p>
 </main>
 </body>
 </html>

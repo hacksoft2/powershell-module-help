@@ -79,5 +79,5 @@ management and policies by vote, contract, or otherwise. Control can be direct o
 
 Commercial redistribution
 To request permission to resell this release or include it in a paid product,
-contact Hacksoft through the VideoTools project on GitHub:
-https://github.com/hacksoft2/VideoTools/issues/new
+contact Hacksoft through the GitHub project for the software you use.
+https://github.com/hacksoft2
