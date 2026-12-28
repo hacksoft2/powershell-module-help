@@ -15,8 +15,10 @@
   <p>Help for 64-bit Windows PowerShell 5.1, in English and French. The modules include local help at installation.</p>
   <h2 id="hacksoftbridge">Hacksoft Android Bridge</h2>
   <p>Use PowerShell 7.2 or later on Windows x64 to connect a phone, join a hotspot or mirror the screen. Help is available in English.</p>
-  <pre><code>Update-Help -FullyQualifiedModule @{ModuleName="HacksoftBridge"; RequiredVersion="1.5.0"} -UICulture en-US
-Get-Help HacksoftBridge\Connect-ADB -Full</code></pre>
+  <pre><code>Update-Help -Module HacksoftAndroidBridge -Force
+Get-Help HacksoftAndroidBridge\Connect-ADB -Full</code></pre>
+  <p>The former HacksoftBridge 1.5.0 feed is still available. If 1.3.2 is also installed, select the version that supports help updates.</p>
+  <pre><code>Update-Help -FullyQualifiedModule @{ModuleName="HacksoftBridge"; RequiredVersion="1.5.0"} -Force</code></pre>
   <h2 id="gpuinfo">GPUInfo</h2>
   <p>Inventory Windows graphics adapters, dedicated memory, drivers and codec reference data.</p>
   <pre><code>Get-Help about_GPUInfo
